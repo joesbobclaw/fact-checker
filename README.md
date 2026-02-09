@@ -103,11 +103,44 @@ Two discrete processes with separate contexts:
 
 ## Newspack Application
 
-For news publishers:
-- **Pre-publish check** — Scan articles before publishing
+### The Business Insight
+
+> "The evals for AI tools is the actual product Newspack can charge for. AI headline writers and article summary generators are easy. But evaluating them for accuracy, quality, and IMPACT is our fulcrum." — Joe, 2026-02-08
+
+AI generators are commoditized. The **evaluation layer** is the moat:
+
+| Layer | Commodity? | Value |
+|-------|-----------|-------|
+| AI headline writer | ✅ Everyone has one | Low |
+| AI summarizer | ✅ Everyone has one | Low |
+| **Accuracy eval** | ❌ Hard to build | High |
+| **Quality eval** | ❌ Subjective, needs training | High |
+| **Impact prediction** | ❌ Needs newsroom data | Very High |
+
+### Product Vision
+
+```
+[Any AI Generator] → [Newspack Eval Platform] → [Human Editor] → [Publish]
+                              ↑
+                      This is the product
+```
+
+Newspack doesn't need to build AI writers. Newspack builds the **trust layer** that sits between AI and publish.
+
+### Eval Dimensions
+
+1. **Accuracy** — Is it factually correct? (This project)
+2. **Quality** — Is it well-written? On-brand? Appropriate tone?
+3. **Impact** — Will it drive engagement? SEO-optimized? Click-worthy?
+4. **Feedback** — Did it actually perform? Learn from outcomes.
+
+### For Publishers
+
+- **Pre-publish check** — Scan AI-generated content before publishing
 - **Archive audit** — Verify claims in existing content
 - **Source tracking** — Ensure all facts have citations
 - **Correction workflow** — Flag disputed claims for editor review
+- **Performance correlation** — Which AI outputs performed best?
 
 ## Metrics Dashboard
 
