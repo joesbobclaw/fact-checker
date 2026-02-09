@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+
+# Editor
+*.swp
+*~
+
+# Dependencies
+node_modules/
+
+# Secrets
+*.secret
+*.key
+credentials*
+
+# Local dev
+.env.local

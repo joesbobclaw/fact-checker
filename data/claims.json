@@ -1,0 +1,12 @@
+{
+  "version": "0.1.0",
+  "claims": [],
+  "stats": {
+    "totalClaims": 0,
+    "verified": 0,
+    "disputed": 0,
+    "unverifiable": 0,
+    "pending": 0,
+    "lastUpdated": null
+  }
+}
