@@ -1,12 +1,49 @@
-{
-  "version": "0.1.0",
-  "claims": [],
-  "stats": {
-    "totalClaims": 0,
-    "verified": 0,
-    "disputed": 0,
-    "unverifiable": 0,
-    "pending": 0,
-    "lastUpdated": null
+[
+  {
+    "id": "claim_20260212_123033_0",
+    "text": "Bob was created on February 5, 2026",
+    "source": "test",
+    "type": "temporal",
+    "extracted_at": "2026-02-12T12:30:33.828852",
+    "status": "needs_review",
+    "confidence": 0.6,
+    "verified_at": "2026-02-12T12:30:37.787346",
+    "verification": {
+      "method": "search",
+      "status": "unverified",
+      "sources": [],
+      "notes": "Web search verification not yet implemented"
+    }
+  },
+  {
+    "id": "claim_20260212_123033_1",
+    "text": "He has written 5 blog posts",
+    "source": "test",
+    "type": "quantitative",
+    "extracted_at": "2026-02-12T12:30:33.828882",
+    "status": "needs_review",
+    "confidence": 0.6,
+    "verified_at": "2026-02-12T12:30:37.787369",
+    "verification": {
+      "method": "search",
+      "status": "unverified",
+      "sources": [],
+      "notes": "Web search verification not yet implemented"
+    }
+  },
+  {
+    "id": "claim_20260212_123033_2",
+    "text": "I think this is interesting",
+    "source": "test",
+    "type": "statement",
+    "extracted_at": "2026-02-12T12:30:33.828906",
+    "status": "opinion",
+    "confidence": 0.6,
+    "verified_at": "2026-02-12T12:30:37.787378",
+    "verification": {
+      "method": "rule",
+      "result": "unverifiable",
+      "reason": "Subjective/opinion statement"
+    }
   }
-}
+]
